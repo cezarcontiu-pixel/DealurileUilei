@@ -1,0 +1,33 @@
+{
+  "currency": "RON",
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Dulceață de zmeură",
+      "category": "Dulceață",
+      "price": 20.0,
+      "image": "assets/img/poza-in-curand.png"
+    },
+    {
+      "id": "prod-002",
+      "name": "Sirop de căpșuni",
+      "category": "Sirop",
+      "price": 25.0,
+      "image": "assets/img/poza-in-curand.png"
+    },
+    {
+      "id": "prod-003",
+      "name": "Zacuscă clasică",
+      "category": "Zacuscă",
+      "price": 25.0,
+      "image": "assets/img/poza-in-curand.png"
+    },
+    {
+      "id": "prod-004",
+      "name": "Gogoșari murați",
+      "category": "Murături",
+      "price": 15.0,
+      "image": "assets/img/poza-in-curand.png"
+    }
+  ]
+}

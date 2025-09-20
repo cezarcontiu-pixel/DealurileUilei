@@ -1,0 +1,241 @@
+{
+  "prices": {
+    "Zacuscă": "25 lei / 314 ml",
+    "Murături & conserve": "15 lei / 720 ml",
+    "Dulcețuri": "25 lei / 314 ml",
+    "Compoturi": "15 lei / 720 ml",
+    "Siropuri": "25 lei / 500 ml"
+  },
+  "catalog": [
+    {
+      "cat": "Zacuscă",
+      "name": "Zacuscă clasică (vinete)",
+      "img": "assets/zacusca_clasica.jpg"
+    },
+    {
+      "cat": "Zacuscă",
+      "name": "Zacuscă clasică iute",
+      "img": "assets/zacusca_iute.jpg"
+    },
+    {
+      "cat": "Zacuscă",
+      "name": "Zacuscă cu ciuperci (champignon)",
+      "img": null
+    },
+    {
+      "cat": "Zacuscă",
+      "name": "Zacuscă cu ciuperci (pleurotus)",
+      "img": "assets/zacusca_vinete.jpg"
+    },
+    {
+      "cat": "Zacuscă",
+      "name": "Zacuscă cu hribi",
+      "img": "assets/zacusca_hribi.jpg"
+    },
+    {
+      "cat": "Zacuscă",
+      "name": "Zacuscă cu fasole",
+      "img": "assets/zacusca_fasole.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Salată de ardei iute",
+      "img": "assets/iuteala_ardei.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Hrean în oțet",
+      "img": "assets/hrean.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Tarhon în oțet",
+      "img": "assets/tarhon.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Ardei iuți roșii la borcan",
+      "img": "assets/ardei_iute_borcan.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Ardei iuți cu ceapă (salată)",
+      "img": "assets/ardei_iuti_ceapa.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Castraveți în saramură",
+      "img": "assets/castraveti.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Gogoșari în oțet",
+      "img": "assets/gogosari.jpg"
+    },
+    {
+      "cat": "Murături & conserve",
+      "name": "Ketchup de casă",
+      "img": "assets/ketchup.jpg"
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de zmeură",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de mure",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de caise",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de măceșe",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de vișine",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de gutui",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de prune",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de pere",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de cireșe",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de piersici",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de afine",
+      "img": null
+    },
+    {
+      "cat": "Dulcețuri",
+      "name": "Dulceață de aronia",
+      "img": null
+    },
+    {
+      "cat": "Compoturi",
+      "name": "Compot de struguri",
+      "img": "assets/compot_struguri.jpg"
+    },
+    {
+      "cat": "Compoturi",
+      "name": "Compot de cireșe",
+      "img": "assets/compot_cirese.jpg"
+    },
+    {
+      "cat": "Compoturi",
+      "name": "Compot de căpșuni",
+      "img": "assets/compot_capsuni.jpg"
+    },
+    {
+      "cat": "Compoturi",
+      "name": "Compot de pere",
+      "img": "assets/compot_pere.jpg"
+    },
+    {
+      "cat": "Compoturi",
+      "name": "Compot de prune",
+      "img": "assets/compot_prune.jpg"
+    },
+    {
+      "cat": "Compoturi",
+      "name": "Compot de gutui",
+      "img": "assets/compot_gutui.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de salcâm",
+      "img": "assets/sirop_salcam.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de merișoare",
+      "img": "assets/sirop_merisoare.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de pere",
+      "img": "assets/sirop_pere.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de caise",
+      "img": "assets/sirop_caise.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de mentă sălbatică",
+      "img": "assets/sirop_menta.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de coacăze",
+      "img": "assets/sirop_coacaze.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de căpșuni",
+      "img": "assets/sirop_capsuni.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de cireșe",
+      "img": "assets/sirop_cirese.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de mure",
+      "img": "assets/sirop_mure.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de cătină",
+      "img": "assets/sirop_catina.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de zmeură",
+      "img": "assets/sirop_zmeura.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de trandafir",
+      "img": "assets/sirop_trandafir.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de afine",
+      "img": "assets/sirop_afine.jpg"
+    },
+    {
+      "cat": "Siropuri",
+      "name": "Sirop de muguri de brad",
+      "img": "assets/sirop_brad.jpg"
+    }
+  ]
+}

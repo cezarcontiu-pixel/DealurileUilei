@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dealurile Uilei</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="container">
+  <h1>Dealurile Uilei</h1>
+  <nav>
+    <a href="#products">Produse</a>
+    <a href="#about">Despre</a>
+    <a href="#contact">Contact</a>
+    <button id="openCart">🛒 Coș (<span id="cartCount">0</span>)</button>
+  </nav>
+</header>
+<main class="container">
+<section id="products">
+  <h2>Produse</h2>
+  <div id="productGrid" class="grid"></div>
+</section>
+<section id="about">
+  <h2>Despre Dealurile Uilei</h2>
+  <p>Suntem o familie din satul Uila, comuna Batoș (Mureș). De peste un deceniu punem în borcane și sticle gusturi simple și curate...</p>
+</section>
+<section id="contact">
+  <h2>Comandă acum</h2>
+  <p>Email: dealurileuilii@gmail.com</p>
+  <p>Tel: 0744 869 436 • 0752 491 925</p>
+</section>
+</main>
+<aside id="cartDrawer" class="drawer">
+  <div class="drawer-content">
+    <header><h3>Coș</h3><button id="closeCart">X</button></header>
+    <div id="cartItems"></div>
+    <footer>
+      <span>Total: <strong id="cartTotal">0 RON</strong></span>
+      <a id="checkoutWA" class="btn" href="#">Plătește pe WhatsApp</a>
+    </footer>
+  </div>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>
